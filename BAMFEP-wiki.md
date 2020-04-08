@@ -21,8 +21,8 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 * Assembly at AMT.
 ** Crafty Avengers, Crafty Rachel and crew ([Inventory, Kit Calculator, Daily Kit records](https://docs.google.com/spreadsheets/d/1AWKur9Nw17hS2AmrwCMvixNHPBKjTvWUqCmIT1xqpFk/edit#gid=1363236252)) 
 * Delivery
-** Dames Don't Care ([FB](https://www.facebook.com/groups/DamesDontCareVolunteerDelivery/about/)) | [Request delivery](https://forms.gle/KKbSs2Yb3LQx1vfSA))
-** Clover and crew
+* * Dames Don't Care ([FB](https://www.facebook.com/groups/DamesDontCareVolunteerDelivery/about/)) | [Request delivery](https://forms.gle/KKbSs2Yb3LQx1vfSA))
+* * Clover and crew
 
 ## Joona's disposable shields
 * windows cut by atticus
@@ -34,7 +34,7 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 
 # Testing and Feedback
 * Teresa Hernandez and crew
-** (add link to intake form and spreadsheets for test production/delivery/feedback)
+* * (add link to intake form and spreadsheets for test production/delivery/feedback)
 
 
 
