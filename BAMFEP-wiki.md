@@ -35,6 +35,12 @@ So far I have the pipeline info for Neil's but not others.
 * Disposable face shields -  (Joona Fabriculture Artisan Curtains and Upholstery)
 * Mask sewing (Crafty or a crew of folks?)
 
+# Organization
+* FB group: Shannon, Rachel McConnell, Gerard
+* Fundraising: Shannon's gofundme
+* Expenses and bookkeeping: Elizabeth Yin
+* Project management: Audrey, Liz, Crafty
+
 
 
 
