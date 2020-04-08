@@ -19,6 +19,7 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 * Foam strips - at AMT. May sometimes need cutting at AMT.
 * Boxes (for kit shipping/delivery)
 * Assembly at AMT.
+* * Safety protocol doc
 * * Crafty Avengers, Crafty Rachel and crew ([Inventory, Kit Calculator, Daily Kit records](https://docs.google.com/spreadsheets/d/1AWKur9Nw17hS2AmrwCMvixNHPBKjTvWUqCmIT1xqpFk/edit#gid=1363236252)) 
 * Delivery
 * * Dames Don't Care ([FB](https://www.facebook.com/groups/DamesDontCareVolunteerDelivery/about/)) | [Request delivery](https://forms.gle/KKbSs2Yb3LQx1vfSA))
@@ -43,8 +44,6 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 
 
 
-
-
 # List of projects to describe
 So far I have the pipeline info for Neil's but not others.
 
@@ -52,7 +51,19 @@ So far I have the pipeline info for Neil's but not others.
 * Reusable face shields - 3D printed design (Laney FabLab)
 * Disposable face shields -  (Joona Fabriculture Artisan Curtains and Upholstery)
 * Mask sewing (Crafty or a crew of folks?)
-* MakeMePPE's [spreadsheet](https://docs.google.com/spreadsheets/d/1SPUvzhlugUDENaLy_sAIhrT6p5wsidsNw_5ODQN6rw8/edit?ts=5e83e800#gid=2088308647 ) Alameda/SF Bay all PPE requests pending and fulfilled. 
+
+# Other groups doing similar work
+We are cooperating with lots of these.
+* MakeMePPE - Ashley C.
+* * MakeMePPE's [spreadsheet](https://docs.google.com/spreadsheets/d/1SPUvzhlugUDENaLy_sAIhrT6p5wsidsNw_5ODQN6rw8/edit?ts=5e83e800#gid=2088308647 ) Alameda/SF Bay all PPE requests pending and fulfilled. 
+* GetMePPE (national)
+* MakerNexus
+* Helpful Engineering
+* BAFSS (Noisebridge based?)
+* Dames Don't Care (delivery in Bay Area)
+* Bay Area PPE all bay area, Sal Bednarz
+
+
 
 # Organization
 * FB group: Shannon, Rachel McConnell, Gerard
@@ -61,6 +72,11 @@ So far I have the pipeline info for Neil's but not others.
 * Project management: Audrey, Liz, Crafty
 
 
-
+# Volunteering
+* Form for volunteer intake
+* AMT members - help Crafty
+* Drivers
+* Joona can use help for assembly
+* Neil's needs help for gluing. 
 
 
