@@ -11,7 +11,7 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 * [Requests for Visor Style Face Shields](https://docs.google.com/spreadsheets/d/1jEyKZPTkyp0SqqnLEcsiyYucgVOlZ75fQSbopXd5e1Y/edit#gid=0) for Neil's and Joona
 
 ## Neil's Shields Pipeline
-* Design and components:
+* Design and components, [Instructables](https://www.instructables.com/id/Face-Shield-for-Medical-Personnel/)
 * Sourcing for materials: Danny Beesley
 * Shield cutting - ([m0xy labs](https://www.m0xy.com/). Atticus and crew.
 * Visors, 2 part, CNC at [Neil's CNC](https://www.nealscnc.com/). Shiny Rachel and crew.
