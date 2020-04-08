@@ -28,8 +28,8 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 * Assembly at AMT.
 ** Crafty Rachel's ([Inventory, Kit Calculator, Daily Kit records](https://docs.google.com/spreadsheets/d/1AWKur9Nw17hS2AmrwCMvixNHPBKjTvWUqCmIT1xqpFk/edit#gid=1363236252)) 
 * Delivery
-* Testing and feedback - Teresa 
-** 
+* Testing and feedback - Teresa Hernandez and crew
+** (add link to intake form and spreadsheets for test production/delivery/feedback)
 
 
 
