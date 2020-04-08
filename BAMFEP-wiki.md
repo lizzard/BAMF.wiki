@@ -3,12 +3,7 @@ Welcome to the BAMF wiki!
 # What we’re working on
 Prototyping shields and other PPE. Making face shields and other equipment and delivering it directly to health care workers. 
 
-* Reusable face shields - Neil's CNC design (Neal’s CNC, m0xy, AMT)
-* Reusable face shields - 3D printed design (Laney FabLab)
-* Disposable face shields -  (Joona Fabriculture Artisan Curtains and Upholstery)
-* Mask sewing (Crafty or a crew of folks?)
-
-# Pipeline
+# Pipelines
 
 ## Health care workers
 * Prototype testers
@@ -32,7 +27,13 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 * Teresa Hernandez and crew
 ** (add link to intake form and spreadsheets for test production/delivery/feedback)
 
+# List of projects to describe
+So far I have the pipeline info for Neil's but not others.
 
+* Reusable face shields - Neil's CNC design (Neal’s CNC, m0xy, AMT)
+* Reusable face shields - 3D printed design (Laney FabLab)
+* Disposable face shields -  (Joona Fabriculture Artisan Curtains and Upholstery)
+* Mask sewing (Crafty or a crew of folks?)
 
 
 
