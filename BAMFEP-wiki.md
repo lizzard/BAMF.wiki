@@ -25,6 +25,9 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 * * Clover and crew
 
 ## Joona's disposable shields
+* Link to gofundme
+* Address (for delivery)
+* Link to process/design/materials
 * windows cut by atticus
 * foam is delivered to and cut at Joona's 
 * double stick tape 
