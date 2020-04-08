@@ -8,6 +8,7 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 ## Health care workers
 * Prototype testers
 * HCW who are taking batches of shields
+* [Requests for Visor Style Face Shields](https://docs.google.com/spreadsheets/d/1jEyKZPTkyp0SqqnLEcsiyYucgVOlZ75fQSbopXd5e1Y/edit#gid=0) for Neil's and Joona
 
 ## Neil's Shields Pipeline
 * Design and components:
@@ -27,6 +28,15 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 * Teresa Hernandez and crew
 ** (add link to intake form and spreadsheets for test production/delivery/feedback)
 
+# Joona's disposable shields
+* windows cut by atticus
+* foam is delivered to and cut at Joona's 
+* double stick tape 
+* attach elastic band
+* No visors
+
+
+
 # List of projects to describe
 So far I have the pipeline info for Neil's but not others.
 
@@ -34,6 +44,7 @@ So far I have the pipeline info for Neil's but not others.
 * Reusable face shields - 3D printed design (Laney FabLab)
 * Disposable face shields -  (Joona Fabriculture Artisan Curtains and Upholstery)
 * Mask sewing (Crafty or a crew of folks?)
+* MakeMePPE's [spreadsheet](https://docs.google.com/spreadsheets/d/1SPUvzhlugUDENaLy_sAIhrT6p5wsidsNw_5ODQN6rw8/edit?ts=5e83e800#gid=2088308647 ) Alameda/SF Bay all PPE requests pending and fulfilled. 
 
 # Organization
 * FB group: Shannon, Rachel McConnell, Gerard
