@@ -4,3 +4,34 @@ Welcome to the BAMF wiki!
 Reusable face shields - CNC based design (Neal’s CNC)
 Reusable face shields - 3D printed design (Laney FabLab)
 Disposable face shields -  (Joona Fabriculture Artisan Curtains and Upholstery)
+Mask sewing (Crafty or a crew of folks?)
+
+# Pipeline
+
+## Supply Sourcing
+* Danny Beesley
+* 
+
+## Health care workers
+* Prototype testers
+* HCW who are taking batches of shields
+
+## Neil's Shields Pipeline
+* Design and components:
+* Shield cutting - m0xy labs, Atticus and crew.
+* Visors, 2 part, CNC at [Neil's CNC](https://www.nealscnc.com/). Shiny Rachel and crew.
+* Silicone bands are at Ace Monster Toys ([AMT](https://www.acemonstertoys.org/)). No cutting needed.
+* Foam strips - at AMT. May sometimes need cutting at AMT.
+* Boxes (for kit shipping/delivery)
+* Assembly at AMT.
+** Crafty Rachel's ([Inventory, Kit Calculator, Daily Kit records](https://docs.google.com/spreadsheets/d/1AWKur9Nw17hS2AmrwCMvixNHPBKjTvWUqCmIT1xqpFk/edit#gid=1363236252)) 
+* Delivery
+* Testing and feedback - Teresa 
+** 
+
+
+
+
+
+
+
