@@ -24,17 +24,19 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 ** Dames Don't Care ([FB](https://www.facebook.com/groups/DamesDontCareVolunteerDelivery/about/)) | [Request delivery](https://forms.gle/KKbSs2Yb3LQx1vfSA))
 ** Clover and crew
 
-# Testing and Feedback
-* Teresa Hernandez and crew
-** (add link to intake form and spreadsheets for test production/delivery/feedback)
-
-# Joona's disposable shields
+## Joona's disposable shields
 * windows cut by atticus
 * foam is delivered to and cut at Joona's 
 * double stick tape 
 * attach elastic band
 * No visors
 * [Requests spreadsheet](https://docs.google.com/spreadsheets/d/17DT-7VD4oVwUfArvu1wsdjrtE1wVUezVt7pD2TvwtA8/edit#gid=0)for Joona's  
+
+# Testing and Feedback
+* Teresa Hernandez and crew
+** (add link to intake form and spreadsheets for test production/delivery/feedback)
+
+
 
 
 
