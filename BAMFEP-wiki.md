@@ -34,7 +34,9 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 
 # Testing and Feedback
 * Teresa Hernandez and crew
-* * (add link to intake form and spreadsheets for test production/delivery/feedback)
+* * ([Process document](https://docs.google.com/document/d/1yN7Q_lVmghrngmyH0TBj_LleYncrji2TfmE5c8cfCt4/edit)) 
+* * ([List of prototype tester requests](https://docs.google.com/spreadsheets/d/1g7VPHB2DkWX4sW2p6epBj7DpO_uPxOkMwIz22M6UcB4/edit#gid=771858917))
+
 
 
 
