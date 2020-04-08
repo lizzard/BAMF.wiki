@@ -10,16 +10,13 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 
 # Pipeline
 
-## Supply Sourcing
-* Danny Beesley
-* 
-
 ## Health care workers
 * Prototype testers
 * HCW who are taking batches of shields
 
 ## Neil's Shields Pipeline
 * Design and components:
+* Sourcing for materials: Danny Beesley
 * Shield cutting - ([m0xy labs](https://www.m0xy.com/). Atticus and crew.
 * Visors, 2 part, CNC at [Neil's CNC](https://www.nealscnc.com/). Shiny Rachel and crew.
 * Silicone bands are at Ace Monster Toys ([AMT](https://www.acemonstertoys.org/)). No cutting needed.
@@ -30,7 +27,9 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 * Delivery
 ** Dames Don't Care ([FB](https://www.facebook.com/groups/DamesDontCareVolunteerDelivery/about/)) | [Request delivery](https://forms.gle/KKbSs2Yb3LQx1vfSA))
 ** Clover and crew
-* Testing and feedback - Teresa Hernandez and crew
+
+# Testing and Feedback
+* Teresa Hernandez and crew
 ** (add link to intake form and spreadsheets for test production/delivery/feedback)
 
 
