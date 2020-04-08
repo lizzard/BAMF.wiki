@@ -34,6 +34,7 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 * double stick tape 
 * attach elastic band
 * No visors
+* [Requests spreadsheet](https://docs.google.com/spreadsheets/d/17DT-7VD4oVwUfArvu1wsdjrtE1wVUezVt7pD2TvwtA8/edit#gid=0)for Joona's  
 
 
 
