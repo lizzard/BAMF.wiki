@@ -25,7 +25,7 @@ Prototyping shields and other PPE. Making face shields and other equipment and d
 * * Clover and crew
 
 ## Joona's disposable shields
-* Fundraising [GoFundMe](https://www.gofundme.com/f/medical-masks-and-shields?member=4000324&fbclid=IwAR3iU9x3-IZdrBkXyhsZI4f3_ScNU7qok7H0YpsNwWbgthE7d6WyUdhLyFc)) 
+* Fundraising: ([GoFundMe](https://www.gofundme.com/f/medical-masks-and-shields?member=4000324&fbclid=IwAR3iU9x3-IZdrBkXyhsZI4f3_ScNU7qok7H0YpsNwWbgthE7d6WyUdhLyFc))
 * Address (for delivery)
 * Link to process/design/materials
 * windows cut by atticus
